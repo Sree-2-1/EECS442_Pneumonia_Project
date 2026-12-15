@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+data_location.txt
+results/
+figures/*.png
+*.pt
+results_v3/
+figures_v3/
+slurm-*.out
+.kaggle/
+kaggle.json
+.env
